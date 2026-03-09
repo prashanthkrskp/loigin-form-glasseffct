@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background-image: url("/image/32b0f07f2d2deb93998656fe6193aaa3.jpg");
+    position: relative;
+    background-repeat:no-repeat;
+    background-size: cover;
+}
+#navi{
+    width: 100vw;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position:fixed;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: black;
+}
+li{
+    list-style: none;
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: 10px;
+}
+#search{
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+}
+.container{
+    width: 400px;
+    height: 400px;
+    background-color: rgba(255,255,255,0.1);
+    position: absolute;
+    top: 250px;
+    left: 590px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    flex-direction: column;
+    border: rgba(255,255,255,0.3);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: white;
+}
+.form{
+    padding: 10px;
+    margin-top:10px;
+}
+#inputTypee{
+    padding: 5px;
+    margin: 10px;
+    width: 70%;
+}
+#inputTypep{
+    padding: 5px;
+    margin: 10px;
+    width: 60%;
+}
+.btn{
+     padding: 10px;
+    margin: 10px;
+    width: 60%;
+    background-color: rgb(104, 104, 245);
+    color: white;
+    font-weight: bolder;
+}
+.btn:hover{
+    background-color:rgb(47, 47, 137) ;
+}
